@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TammyAI Creative — Mobile Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#013A80',
+        'on-primary': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'on-surface': '#0C0F14',
+        'on-surface-variant': '#757575',
+        'surface-container-low': '#FBFCFF',
+        'surface-container': '#F3F6F9',
+        'surface-container-high': '#E1F3FF',
+        'ink': '#0C0F14',
+        'on-ink': '#FFFFFF',
+        'sky-blue': '#71C1E8',
+        'on-sky-blue': '#0C0F14',
+        'sky-tint': '#E1F3FF',
+        'on-sky-tint': '#003548',
+        'outline': '#757575',
+        'outline-variant': '#E0E3E6',
+        'canopy-deep': '#2480A4',
+        'canopy-mid': '#469ABF',
+        'canopy-light': '#71C1E8',
+        'modal-backdrop': '#0C0F14',
+        'modal-surface': '#181C1E',
+        'on-modal-surface': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'section-mobile': '48px',
+        'page-margin': '48px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Minimal Mobile Top Nav -->
+    <header class="w-full bg-surface sticky top-0 z-30 border-b border-outline-variant/60">
+      <div class="px-page-margin-mobile h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="inline-flex items-center gap-2 font-display text-title-md text-on-surface tracking-tight" data-design-text-token="title-md">
+          <span class="w-8 h-8 bg-primary text-on-primary inline-flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5">
+              <path d="M5 10H15V13.2H11.8V26H8.2V13.2H5V10Z" fill="#FFFFFF"></path>
+              <path d="M15.5 10H19.4L23.2 18.8L27 10H31V26H27.4V15.8L24.1 23.4H22.3L19 15.8V26H15.5V10Z" fill="#FFFFFF"></path>
+            </svg>
+          </span>
+          <span>TammyAI Creative</span>
+        </a>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#work" class="font-label text-label-sm text-on-surface-variant px-2 py-1" data-design-text-token="label-sm">Work</a>
+          <!-- COMPONENT: button-secondary -->
+          <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm hover:opacity-90 active:scale-95 transition-transform duration-state-change">
+            <span data-design-text-token="label-sm">Contact</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section (Mobile Compact so Work is Visible Sooner) -->
+      <section class="px-page-margin-mobile pt-6 pb-8 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col items-start gap-gutter-sm">
+          <h1 class="font-display text-display-xl-mobile text-on-surface text-balance" data-design-text-token="display-xl-mobile">
+            AI ads that <span class="text-primary">grow</span> beauty brands.
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Every fruit is a real ad. Pick one.
+          </p>
+          <!-- COMPONENT: button-primary -->
+          <a href="#work" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm hover:opacity-90 active:scale-95 transition-transform duration-state-change">
+            <span data-design-text-token="label-lg">Watch the work</span>
+          </a>
+        </div>
+
+        <!-- Smaller Stylized Flat-Vector Tree (6 Large Tappable Blue-Ring Fruit) -->
+        <div class="relative w-full max-w-[320px] h-[250px] ml-auto">
+          <svg viewBox="0 0 320 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-hidden="true">
+            <ellipse cx="170" cy="238" rx="88" ry="8" fill="#F3F6F9"></ellipse>
+
+            <!-- Flat Layered Sky-Blue Canopy (No Gradients) -->
+            <circle cx="105" cy="100" r="58" fill="#2480A4"></circle>
+            <circle cx="225" cy="96" r="56" fill="#2480A4"></circle>
+            <circle cx="165" cy="64" r="64" fill="#2480A4"></circle>
+
+            <circle cx="88" cy="122" r="46" fill="#469ABF"></circle>
+            <circle cx="242" cy="118" r="44" fill="#469ABF"></circle>
+            <circle cx="168" cy="94" r="64" fill="#469ABF"></circle>
+
+            <circle cx="132" cy="76" r="42" fill="#71C1E8"></circle>
+            <circle cx="206" cy="86" r="38" fill="#71C1E8"></circle>
+
+            <!-- Trunk & Branches -->
+            <path d="M158 236C160 198 160 166 157 132H183C180 166 180 198 182 236H158Z" fill="#0C0F14"></path>
+            <path d="M166 164C142 148 118 136 98 122" stroke="#0C0F14" stroke-width="9" stroke-linecap="round"></path>
+            <path d="M174 156C198 140 222 128 242 114" stroke="#0C0F14" stroke-width="9" stroke-linecap="round"></path>
+            <path d="M170 140C169 116 171 98 170 76" stroke="#0C0F14" stroke-width="8" stroke-linecap="round"></path>
+          </svg>
+
+          <!-- Fruit 1 (Deep Blue Ring) -->
+          <button type="button" onclick="openVideoModal(&#39;Glossy Lip Oil — 15s Hook&#39;, &#39;UGC Ad · 9:16&#39;, &#39;../../images/ad_lip_oil.jpg&#39;)" aria-label="Play Glossy Lip Oil ad" class="absolute left-12 top-24 w-14 h-14 rounded-full bg-primary p-1 shadow-md">
+            <div class="relative w-full h-full rounded-full overflow-hidden bg-ink">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4ufhZvBPhVUYggPkClZOr62VpbV-2_h03bl9TT_V_Db9qhD6BvTyNzdd6hRqgcxVAY3jrDUTGdXI4nNEsZ1gyD3nUK0zme1LV4b6DQbXSN2p98Bj7nBQZbSIaCMun16p2pGMlAiMgCHQku5hswzIhE_OFBpmGAtPwBgvwhbOpGeyzAclG2NDyZaj66dYI7Qkpig1NFJcDNaQxtrqbD9dvlpR70ftInuR-ochgp9iSoISQHA" alt="Glossy Lip Oil ad preview" class="w-full h-full object-cover">
+              <span class="absolute inset-0 bg-ink/20 flex items-center justify-center">
+                <span class="w-5 h-5 rounded-full bg-surface text-ink flex items-center justify-center">
+                  <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </span>
+            </div>
+          </button>
+
+          <!-- Label Chip 1 -->
+          <button type="button" onclick="openVideoModal(&#39;Glossy Lip Oil — 15s Hook&#39;, &#39;UGC Ad · 9:16&#39;, &#39;../../images/ad_lip_oil.jpg&#39;)" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="absolute left-0 top-14 inline-flex items-center px-2.5 py-1 rounded-full bg-surface border border-outline-variant shadow-sm font-label text-label-sm text-on-surface">
+            <span data-design-text-token="label-sm">Lip Oil · 0:15</span>
+          </button>
+
+          <!-- Fruit 2 (Sky Blue Ring) -->
+          <button type="button" onclick="openVideoModal(&#39;Dewy Vitamin C Serum&#39;, &#39;Product Film · 9:16&#39;, &#39;../../images/ad_dewy_serum.jpg&#39;)" aria-label="Play Dewy Vitamin C Serum ad" class="absolute left-32 top-8 w-14 h-14 rounded-full bg-sky-blue p-1 shadow-md">
+            <div class="relative w-full h-full rounded-full overflow-hidden bg-ink">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQe18lH5n32vWvtzbTdY-ix1vulxhg0gbjYT3WCBx0HIj_WSYWKDxDGAvu2XuAWE0lYoMoH9xEGP1wy86h_PTAC1a3yzxzxlBy4YRR1oSiaBA78nm9VpKGM-nsyccViRxo_ewXQLq1x4YD8hfweNvwM9LyRymliWTifnh8yymJCxdXRWmg3upKj6dwW1UFLeFscPovPEqSGXIf5bLRUiSaT7MFiWqnn8owSxQ3YXPPM5199pEG4g" alt="Dewy Vitamin C Serum ad preview" class="w-full h-full object-cover">
+              <span class="absolute inset-0 bg-ink/20 flex items-center justify-center">
+                <span class="w-5 h-5 rounded-full bg-surface text-ink flex items-center justify-center">
+                  <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </span>
+            </div>
+          </button>
+
+          <!-- Fruit 3 (Deep Blue Ring) -->
+          <button type="button" onclick="openVideoModal(&#39;Cloud Liquid Blush&#39;, &#39;UGC Hook · 9:16&#39;, &#39;../../images/ad_cloud_blush.jpg&#39;)" aria-label="Play Cloud Liquid Blush ad" class="absolute left-52 top-20 w-14 h-14 rounded-full bg-primary p-1 shadow-md">
+            <div class="relative w-full h-full rounded-full overflow-hidden bg-ink">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwtdCSoMaDDg0KaAzvr1e7XxoWnmzvtnhzaMgcyE2hdq4JJtZjuWkdDaXvu87saeazYVziIzZ74TWDRdq4nkZL023GBq7-EfKKGXzmYTOyMc6I7REhlWnmqogVGT4w4W7Ctq7nbSH4jv41rI2sdGkjQV1ui0fg2rI2Lu3DrOBFs_ClGk1ZPs6LupsfujHGdL3m4D2fuIOnTAic7IQQIZUzn41MiIprR4-X2RzgEq_4gO9kbp4yhFnp" alt="Cloud Liquid Blush ad preview" class="w-full h-full object-cover">
+              <span class="absolute inset-0 bg-ink/20 flex items-center justify-center">
+                <span class="w-5 h-5 rounded-full bg-surface text-ink flex items-center justify-center">
+                  <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </span>
+            </div>
+          </button>
+
+          <!-- Label Chip 2 -->
+          <button type="button" onclick="openVideoModal(&#39;Dewy Vitamin C Serum&#39;, &#39;Product Film · 9:16&#39;, &#39;../../images/ad_dewy_serum.jpg&#39;)" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="absolute right-0 top-6 inline-flex items-center px-2.5 py-1 rounded-full bg-surface border border-outline-variant shadow-sm font-label text-label-sm text-on-surface">
+            <span data-design-text-token="label-sm">Serum · 0:22</span>
+          </button>
+
+          <!-- Fruit 4 (Sky Blue Ring) -->
+          <button type="button" onclick="openVideoModal(&#39;Hydrating SPF Mist&#39;, &#39;Paid Social · 9:16&#39;, &#39;../../images/ad_spf_mist.jpg&#39;)" aria-label="Play Hydrating SPF Mist ad" class="absolute left-24 top-36 w-14 h-14 rounded-full bg-sky-blue p-1 shadow-md">
+            <div class="relative w-full h-full rounded-full overflow-hidden bg-ink">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKj4PiwJZMWZK22olH7tZc_8odcY8Xt6-sbgVkBVF3IUToMoa6q_vJIC9Tr5MvRGcFSfPXBpFtMyv69Vqylqu2tdwr2sYrWyZg9ECz9HbnUxZXdt_9V_4xgHAaaBIQGTG5LCZUihrESzWN2qwW25GD_Ad0l50Xqq8i2hkzqaWljhHT1wFL_2QNERViIm9210TSTwrjTxqnIEmF1b1HCWC4ygrCQ6V6ng60vF3eeyb9F07hRvM" alt="Hydrating SPF Mist ad preview" class="w-full h-full object-cover">
+              <span class="absolute inset-0 bg-ink/20 flex items-center justify-center">
+                <span class="w-5 h-5 rounded-full bg-surface text-ink flex items-center justify-center">
+                  <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </span>
+            </div>
+          </button>
+
+          <!-- Fruit 5 (Deep Blue Ring) -->
+          <button type="button" onclick="openVideoModal(&#39;Golden Hair Elixir&#39;, &#39;Product Film · 9:16&#39;, &#39;../../images/ad_hair_elixir.jpg&#39;)" aria-label="Play Golden Hair Elixir ad" class="absolute left-44 top-36 w-14 h-14 rounded-full bg-primary p-1 shadow-md">
+            <div class="relative w-full h-full rounded-full overflow-hidden bg-ink">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFfO5ybidHvHTgoB1FgqbR0RRE74oUuHJx9JiZcyRRMtcUZbPCOJNbdSfwFhJkgs8DdI8Df5CIgqNxRhrulryYXheDFwrWK63Y7AJwLEWptE0NL4PjrN7LeY40I_WeUuAkEp5EpcrtaBP3rt_2Log1FlMJ_UN55nVGzv2R6-6wiO8C9T9Q7wWYtuOwQb7-HZPwzHn9GmP0l635P0nBXe48Ha5b4Prsk4yYKYyj3LGe7Hs9PnMSylVk" alt="Golden Hair Elixir ad preview" class="w-full h-full object-cover">
+              <span class="absolute inset-0 bg-ink/20 flex items-center justify-center">
+                <span class="w-5 h-5 rounded-full bg-surface text-ink flex items-center justify-center">
+                  <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Work Section: Editorial Index List (Numbered Rows on Mobile) -->
+      <section id="work" class="px-page-margin-mobile py-section-mobile border-t border-outline-variant/60">
+        <div class="flex items-baseline justify-between mb-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            Selected work
+          </h2>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">01 — 06</span>
+        </div>
+
+        <div class="border-t border-outline-variant">
+          <button type="button" onclick="openVideoModal(&#39;Glossy Lip Oil — 15s Hook&#39;, &#39;UGC Ad · 9:16&#39;, &#39;../../images/ad_lip_oil.jpg&#39;)" class="w-full py-4 border-b border-outline-variant flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">01</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Glossy Lip Oil</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">UGC Ad</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">0:15</span>
+              <span class="w-8 h-8 rounded-full border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openVideoModal(&#39;Dewy Vitamin C Serum&#39;, &#39;Product Film · 9:16&#39;, &#39;../../images/ad_dewy_serum.jpg&#39;)" class="w-full py-4 border-b border-outline-variant flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">02</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Dewy Vitamin C Serum</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Product Film</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">0:22</span>
+              <span class="w-8 h-8 rounded-full border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openVideoModal(&#39;Cloud Liquid Blush&#39;, &#39;UGC Hook · 9:16&#39;, &#39;../../images/ad_cloud_blush.jpg&#39;)" class="w-full py-4 border-b border-outline-variant flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">03</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Cloud Liquid Blush</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">UGC Hook</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">0:18</span>
+              <span class="w-8 h-8 rounded-full border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openVideoModal(&#39;Hydrating SPF Mist&#39;, &#39;Paid Social · 9:16&#39;, &#39;../../images/ad_spf_mist.jpg&#39;)" class="w-full py-4 border-b border-outline-variant flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">04</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hydrating SPF Mist</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Paid Social</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">0:15</span>
+              <span class="w-8 h-8 rounded-full border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openVideoModal(&#39;Golden Hair Elixir&#39;, &#39;Product Film · 9:16&#39;, &#39;../../images/ad_hair_elixir.jpg&#39;)" class="w-full py-4 border-b border-outline-variant flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">05</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Golden Hair Elixir</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Product Film</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">0:20</span>
+              <span class="w-8 h-8 rounded-full border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" onclick="openVideoModal(&#39;Ceramide Night Balm&#39;, &#39;Texture Ad · 9:16&#39;, &#39;../../images/ad_night_balm.jpg&#39;)" class="w-full py-4 border-b border-outline-variant flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">06</span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ceramide Night Balm</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Texture Ad</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">0:16</span>
+              <span class="w-8 h-8 rounded-full border border-outline-variant text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Services (4 Items Editorial List) -->
+      <section id="services" class="px-page-margin-mobile py-section-mobile border-t border-outline-variant/60">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface mb-gutter-lg" data-design-text-token="headline-lg-mobile">
+          Services
+        </h2>
+        <div class="flex flex-col gap-gutter-md">
+          <article class="pb-gutter-md border-b border-outline-variant flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">AI UGC Ads</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Creator-style hooks and product stories built for TikTok and Reels.</p>
+          </article>
+          <article class="pb-gutter-md border-b border-outline-variant flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Product Motion</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Studio-lit 9:16 product films without shipping or studio rent.</p>
+          </article>
+          <article class="pb-gutter-md border-b border-outline-variant flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hook Testing</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Multiple scroll-stopping openers per hero SKU for paid social.</p>
+          </article>
+          <article class="pb-gutter-md border-b border-outline-variant flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Launch Sprints</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Coordinated ad packs tailored for new beauty drops and seasonal pushes.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Strip -->
+      <section id="about" class="px-page-margin-mobile py-section-mobile border-t border-outline-variant/60">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            Made for modern beauty founders.
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            TammyAI Creative pairs AI-native video direction with beauty ad craft so skincare, makeup, and haircare brands explore fresh creative angles without slow production cycles.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Big Contact Footer -->
+    <footer id="contact" class="w-full border-t border-outline-variant bg-surface px-page-margin-mobile py-section-mobile flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <h2 class="font-display text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Ready to <span class="text-primary">grow</span> your next launch?
+        </h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Send your product link and campaign goals.
+        </p>
+      </div>
+
+      <div class="flex flex-col items-start gap-gutter-sm">
+        <a href="mailto:tammyaicreative@gmail.com" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-lg">tammyaicreative@gmail.com</span>
+        </a>
+        <a href="https://instagram.com/tammyai.creative" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          <span data-design-text-token="label-lg">@tammyai.creative</span>
+        </a>
+      </div>
+
+      <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+          © 2026 TammyAI Creative
+        </span>
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+          Abeokuta, Nigeria
+        </span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Mobile Video Player Modal -->
+  <dialog id="video-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="video-modal-title" class="rounded-xl bg-modal-surface text-on-modal-surface p-gutter-md max-w-[350px] w-full backdrop:bg-modal-backdrop/90 shadow-2xl border border-outline/20 m-auto">
+    <header class="flex items-center justify-between gap-gutter-sm mb-gutter-sm">
+      <div class="flex flex-col">
+        <h2 id="video-modal-title" class="font-title text-title-md text-on-modal-surface" data-design-text-token="title-md">Glossy Lip Oil</h2>
+        <span id="video-modal-meta" class="font-label text-label-sm text-on-modal-surface/70" data-design-text-token="label-sm">UGC Ad · 9:16</span>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;video-modal&#39;).close()" aria-label="Close video player" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/10 text-on-modal-surface">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+    <div class="relative aspect-[9/16] w-full rounded-lg bg-modal-backdrop overflow-hidden">
+      <img id="video-modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA4ufhZvBPhVUYggPkClZOr62VpbV-2_h03bl9TT_V_Db9qhD6BvTyNzdd6hRqgcxVAY3jrDUTGdXI4nNEsZ1gyD3nUK0zme1LV4b6DQbXSN2p98Bj7nBQZbSIaCMun16p2pGMlAiMgCHQku5hswzIhE_OFBpmGAtPwBgvwhbOpGeyzAclG2NDyZaj66dYI7Qkpig1NFJcDNaQxtrqbD9dvlpR70ftInuR-ochgp9iSoISQHA" alt="Selected beauty ad preview" class="w-full h-full object-cover">
+    </div>
+  </dialog>
+
+  <script>
+    function openVideoModal(title, meta, imgSrc) {
+      document.getElementById('video-modal-title').textContent = title;
+      document.getElementById('video-modal-meta').textContent = meta;
+      document.getElementById('video-modal-img').src = imgSrc;
+      document.getElementById('video-modal').showModal();
+    }
+  </script>
+
+
+</body></html>

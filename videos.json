@@ -1,0 +1,96 @@
+{
+  "_README": "Replace each TODO title and brand with the real ones. Category is the FORMAT only: AI UGC, Product Ad, Micro-Drama or Static. Skincare/haircare goes in the title or description, not category. File must match the mp4 name in public/videos. Copy one entry to add a video; it takes the next fruit seat.",
+  "_template": {
+    "title": "TODO real title",
+    "brand": "TODO brand",
+    "category": "AI UGC",
+    "file": "todo-video.mp4",
+    "description": ""
+  },
+  "videos": [
+    {
+      "title": "TODO Spanish haircare client wash-day",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "01.mp4",
+      "description": "Haircare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Skincare piece 1",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "02.mp4",
+      "description": "Skincare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Skincare piece 2",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "03.mp4",
+      "description": "Skincare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Skincare piece 3",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "04.mp4",
+      "description": "Skincare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Skincare piece 4",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "05.mp4",
+      "description": "Skincare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Skincare piece 5",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "06.mp4",
+      "description": "Skincare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Skincare piece 6",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "07.mp4",
+      "description": "Skincare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Haircare piece 1",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "08.mp4",
+      "description": "Haircare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Haircare piece 2",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "09.mp4",
+      "description": "Haircare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Haircare piece 3",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "10.mp4",
+      "description": "Haircare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Haircare piece 4",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "11.mp4",
+      "description": "Haircare — replace with one honest line about this piece."
+    },
+    {
+      "title": "TODO Beauty piece 1",
+      "brand": "TODO brand",
+      "category": "AI UGC",
+      "file": "12.mp4",
+      "description": "Beauty — replace with one honest line about this piece."
+    }
+  ]
+}
