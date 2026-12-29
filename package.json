@@ -1,0 +1,33 @@
+{
+  "name": "tammyai-tree-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/validate-videos.mjs && node scripts/prepare-posters.mjs",
+    "predev": "node scripts/prepare-posters.mjs",
+    "build": "next build",
+    "validate": "node scripts/validate-videos.mjs",
+    "typecheck": "tsc --noEmit",
+    "preview": "npx --yes serve out"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}
