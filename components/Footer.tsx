@@ -9,7 +9,7 @@ export function Footer() {
         <ContactLinks quiet />
       </div>
       <p className="text-[0.9375rem] text-grey">
-        © {new Date().getFullYear()} TammyAI Creative. Made in Abeokuta, Nigeria, for beauty brands anywhere.
+        © {new Date().getFullYear()} TammyAI Creative. For beauty brands anywhere.
       </p>
     </footer>
   );
