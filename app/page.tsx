@@ -23,8 +23,8 @@ export const metadata: Metadata = {
 };
 
 const FACTS = [
-  ["Who", "Adeleke Ajagbe"],
-  ["Where", "Abeokuta, Nigeria. Remote worldwide."],
+  ["Who", "Adeleke"],
+  ["Where", "Remote worldwide."],
   ["Languages", "English and Yoruba"],
   ["Works with", "Beauty brands, and agencies that need overflow or white-label help"],
 ];
@@ -59,7 +59,7 @@ export default function Home() {
           </h2>
           <div className="mt-8 max-w-[58ch] space-y-5 text-lg lg:mt-10">
             <p>
-              I&rsquo;m Adeleke Ajagbe, the person behind TammyAI Creative. I&rsquo;m a beauty UGC creator who works with AI instead of a camera crew, and I pair
+              I&rsquo;m Adeleke, the person behind TammyAI Creative. I&rsquo;m a beauty UGC creator who works with AI instead of a camera crew, and I pair
               AI filmmaking with social media and ad strategy.
             </p>
             <p>
