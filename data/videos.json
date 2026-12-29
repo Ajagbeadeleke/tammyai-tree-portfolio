@@ -1,96 +1,116 @@
 {
-  "_README": "Replace each TODO title and brand with the real ones. Category is the FORMAT only: AI UGC, Product Ad, Micro-Drama or Static. Skincare/haircare goes in the title or description, not category. File must match the mp4 name in public/videos. Copy one entry to add a video; it takes the next fruit seat.",
+  "_README": "Real portfolio videos: 11 from Notion AI Video Project Library + 2 new Spanish haircare videos from Drive (29 Dec 2026). Category is FORMAT only. Copy one entry to add a video; it takes the next fruit seat. Brand labels marked client were blank in Notion and need Adeleke confirmation.",
   "_template": {
-    "title": "TODO real title",
-    "brand": "TODO brand",
+    "title": "Real title",
+    "brand": "Brand name",
     "category": "AI UGC",
-    "file": "todo-video.mp4",
-    "description": ""
+    "file": "video-name.mp4",
+    "description": "One honest line about this piece."
   },
   "videos": [
     {
-      "title": "TODO Spanish haircare client wash-day",
-      "brand": "TODO brand",
+      "title": "Spanish Haircare Routine Story",
+      "brand": "Haircare client",
       "category": "AI UGC",
-      "file": "01.mp4",
-      "description": "Haircare — replace with one honest line about this piece."
+      "file": "spanish-haircare-routine-story.mp4",
+      "description": "Haircare — routine-based storytelling made for a Spanish-speaking audience, showing the steps in order.",
+      "duration": 30
     },
     {
-      "title": "TODO Skincare piece 1",
-      "brand": "TODO brand",
+      "title": "Wash-Day Scalp Care Routine",
+      "brand": "Haircare client",
       "category": "AI UGC",
-      "file": "02.mp4",
-      "description": "Skincare — replace with one honest line about this piece."
+      "file": "wash-day-scalp-care-routine.mp4",
+      "description": "Haircare — wash-day routine showing how to use the shampoo and rinse-out conditioner, including scalp care with braids.",
+      "duration": 40
     },
     {
-      "title": "TODO Skincare piece 2",
-      "brand": "TODO brand",
+      "title": "Skincare Creator Talk",
+      "brand": "Elysian Global Essentials",
       "category": "AI UGC",
-      "file": "03.mp4",
-      "description": "Skincare — replace with one honest line about this piece."
+      "file": "elysian-skincare-creator-talk.mp4",
+      "description": "Skincare — creator-style talking piece for Elysian Global Essentials.",
+      "duration": 30
     },
     {
-      "title": "TODO Skincare piece 3",
-      "brand": "TODO brand",
+      "title": "Skincare Routine Application",
+      "brand": "Elysian Global Essentials",
       "category": "AI UGC",
-      "file": "04.mp4",
-      "description": "Skincare — replace with one honest line about this piece."
+      "file": "elysian-skincare-routine-application.mp4",
+      "description": "Skincare — essence and cream applied step by step in a bathroom routine.",
+      "duration": 22
     },
     {
-      "title": "TODO Skincare piece 4",
-      "brand": "TODO brand",
+      "title": "Skincare Unboxing",
+      "brand": "Elysian Global Essentials",
       "category": "AI UGC",
-      "file": "05.mp4",
-      "description": "Skincare — replace with one honest line about this piece."
+      "file": "elysian-skincare-unboxing.mp4",
+      "description": "Skincare — unboxing the Elysian Global Essentials set and showing each product.",
+      "duration": 33
     },
     {
-      "title": "TODO Skincare piece 5",
-      "brand": "TODO brand",
+      "title": "LED Face Mask Routine",
+      "brand": "Beauty client",
       "category": "AI UGC",
-      "file": "06.mp4",
-      "description": "Skincare — replace with one honest line about this piece."
+      "file": "led-face-mask-routine.mp4",
+      "description": "Skincare — short-form concept showing where an LED face mask fits into a routine, including travel use.",
+      "duration": 66
     },
     {
-      "title": "TODO Skincare piece 6",
-      "brand": "TODO brand",
+      "title": "Bar Soap Routine",
+      "brand": "SELAM",
       "category": "AI UGC",
-      "file": "07.mp4",
-      "description": "Skincare — replace with one honest line about this piece."
+      "file": "selam-bar-soap-routine.mp4",
+      "description": "Skincare — application scenes and routine-based storytelling for a bar soap.",
+      "duration": 38
     },
     {
-      "title": "TODO Haircare piece 1",
-      "brand": "TODO brand",
+      "title": "Hair Growth Tonic Application",
+      "brand": "Haircare client",
       "category": "AI UGC",
-      "file": "08.mp4",
-      "description": "Haircare — replace with one honest line about this piece."
+      "file": "hair-growth-tonic-application.mp4",
+      "description": "Haircare — scalp tonic spray shown up close and applied along the hairline.",
+      "duration": 38
     },
     {
-      "title": "TODO Haircare piece 2",
-      "brand": "TODO brand",
+      "title": "Hair Wash Routine",
+      "brand": "Haircare client",
       "category": "AI UGC",
-      "file": "09.mp4",
-      "description": "Haircare — replace with one honest line about this piece."
+      "file": "hair-wash-routine.mp4",
+      "description": "Haircare — wash routine from dry hair to lathering shampoo at the sink.",
+      "duration": 30
     },
     {
-      "title": "TODO Haircare piece 3",
-      "brand": "TODO brand",
-      "category": "AI UGC",
-      "file": "10.mp4",
-      "description": "Haircare — replace with one honest line about this piece."
+      "title": "DHT Tea Awareness Story",
+      "brand": "Haircare client",
+      "category": "Micro-Drama",
+      "file": "dht-tea-awareness-story.mp4",
+      "description": "Haircare — story-led awareness piece built around a DHT tea product, from kitchen to mirror.",
+      "duration": 48
     },
     {
-      "title": "TODO Haircare piece 4",
-      "brand": "TODO brand",
-      "category": "AI UGC",
-      "file": "11.mp4",
-      "description": "Haircare — replace with one honest line about this piece."
+      "title": "Curves Drink Product Ad",
+      "brand": "Beauty client",
+      "category": "Product Ad",
+      "file": "curves-drink-product-ad.mp4",
+      "description": "Beauty — product hero ad with texture swirl and bottle shots.",
+      "duration": 10
     },
     {
-      "title": "TODO Beauty piece 1",
-      "brand": "TODO brand",
+      "title": "Spanish Hair Length Story",
+      "brand": "Haircare client",
       "category": "AI UGC",
-      "file": "12.mp4",
-      "description": "Beauty — replace with one honest line about this piece."
+      "file": "spanish-hair-length-story.mp4",
+      "description": "Haircare — Spanish-subtitled story about hair length and breakage, from frustration to routine.",
+      "duration": 28
+    },
+    {
+      "title": "Spanish Refreshing Scalp Routine",
+      "brand": "Haircare client",
+      "category": "AI UGC",
+      "file": "spanish-refreshing-scalp-routine.mp4",
+      "description": "Haircare — Spanish refreshing scalp routine piece with music, showing the scalp-care moment.",
+      "duration": 25
     }
   ]
 }
