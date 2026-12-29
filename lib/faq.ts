@@ -30,6 +30,6 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Where are you based, and who do you work with?",
-    a: "I am based in Abeokuta, Nigeria, and work remotely with brands worldwide. I work in English and Yoruba.",
+    a: "I work remotely with brands worldwide. I work in English and Yoruba.",
   },
 ];
